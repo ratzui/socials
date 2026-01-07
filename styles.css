@@ -8,52 +8,48 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    color: white;
 }
 
 .card {
-    width: 1200px;
-    height: 800px;
-    background-color: white;
+    width: 910px;
+    height: 960px;
+    background-color: rgb(27, 50, 50);
     display: flex;
-    border-radius: 50px;
-}
-
-.card-column {
-    width: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     flex-direction: column;
+    border-radius: 50px;
+    padding: 20px;
 }
 
 .card-header {
+    margin-top: 30px;
     display: flex;
     align-items: center;
     flex-direction: column;
     font-size: 18px;
     font-weight: 500;
-    margin-bottom: 70px;
+    margin-bottom: 65px;
 }
 
 .card-header h1 {
     font-size: 50px;
     font-weight: 700;
-    color: rgb(224, 176, 255);
 }
 
 .card-header hr {
-    width: 80%;
+    width: 60%;
     height: 5px;
-    background-color: rgb(224, 176, 255);
     border-radius: 5px;
     margin-bottom: 40px;
     border: none;
+    background-color: white;
 }
 
 .card-body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 20px;
 }
 
 .card-body ul {
@@ -62,7 +58,7 @@ body {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 38px;
+    gap: 70px;
 }
 
 .card-body-link {
@@ -72,25 +68,21 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 180px;
-    height: 65px;
-    background-color: rgb(224, 176, 255);
+    width: 250px;
+    height: 80px;
+    background-color: white;
     border-radius: 20px;
-    gap: 10px;
+    gap: 15px;
+    font-size: 20px;
 }
 
 .card-body-link-icon {
-    width: 25px;
-    height: 25px;
-}
-
-.profile {
-    width: 500px;
-    height: 500px;
-    border-radius: 50%;
+    width: 30px;
+    height: 30px;
 }
 
 .imprint {
-    margin-top: 200px;
-    color: gray;
+    margin-top: 320px;
+    color: rgb(138, 132, 132);
+    font-size: 20px;
 }
